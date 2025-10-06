@@ -25,17 +25,6 @@ lib/
     ├── main.dart       # Main Stopwatch Page
 ```
 
----
-
-## 📸 Preview
-
-| Stopwatch UI | Running State |
-|:-------------:|:-------------:|
-| ![Stopwatch](assets/preview1.png) | ![Running](assets/preview2.png) |
-
-*(You can replace these images with your actual screenshots.)*
-
----
 
 ## 🧠 How It Works
 - Uses **`CustomPainter`** to draw the circular progress.
